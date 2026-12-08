@@ -18,8 +18,8 @@ jobs:
         run: uv run ruff check modelsync tests scripts
       - name: pyright
         run: uv run pyright
-      - name: mypy
-        run: uv run --with mypy mypy modelsync --ignore-missing-imports
+      - name: ty
+        run: uv run --locked ty check modelsync
       - name: pytest
         run: uv run pytest -q
   image:
