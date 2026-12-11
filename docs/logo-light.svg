@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 112" width="610" height="112" role="img" aria-label="gpustack-modelsync">
+  <title>gpustack-modelsync</title>
+  <g transform="translate(4 4) scale(0.40625)">
+  <defs>
+    <linearGradient id="tile" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#172138"/>
+      <stop offset="100%" stop-color="#0c1220"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.38"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="url(#tile)"/>
+  <rect x="14" y="14" width="228" height="228" rx="54" fill="url(#glow)"/>
+  <rect x="15.5" y="15.5" width="225" height="225" rx="52.5" fill="none" stroke="url(#rim)" stroke-width="2.5"/>
+  <defs>
+    <linearGradient id="msGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+  </defs>
+  <!-- Top & bottom GPU node blades -->
+  <rect x="52" y="54" width="152" height="36" rx="10" fill="#1e293b" stroke="#38bdf8" stroke-width="5"/>
+  <circle cx="182" cy="72" r="6" fill="#34d399"/>
+  <rect x="52" y="166" width="152" height="36" rx="10" fill="#1e293b" stroke="#818cf8" stroke-width="5"/>
+  <circle cx="182" cy="184" r="6" fill="#38bdf8"/>
+  <!-- Sync cycle in center -->
+  <path d="M98 118 A30 30 0 0 1 158 118" fill="none" stroke="url(#msGrad)" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="164,104 164,126 144,118" fill="#818cf8"/>
+  <path d="M158 138 A30 30 0 0 1 98 138" fill="none" stroke="url(#msGrad)" stroke-width="10" stroke-linecap="round"/>
+  <polygon points="92,152 92,130 112,138" fill="#38bdf8"/>
+
+  </g>
+  <text x="128" y="74" font-family="system-ui, -apple-system, 'Segoe UI', Inter, sans-serif" font-size="44" letter-spacing="-1"><tspan font-weight="400" fill="#475569">gpustack-</tspan><tspan font-weight="750" fill="#0284c7">modelsync</tspan></text>
+</svg>

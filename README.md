@@ -1,4 +1,9 @@
-# gpustack-modelsync
+<h1>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo-dark.svg">
+    <img src="docs/logo-light.svg" alt="gpustack-modelsync" width="460">
+  </picture>
+</h1>
 
 [![CI](https://github.com/maci0/gpustack-modelsync/actions/workflows/ci.yml/badge.svg)](https://github.com/maci0/gpustack-modelsync/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
