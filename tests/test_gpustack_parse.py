@@ -39,6 +39,13 @@ def test_mounts_and_max_free_robust():
     assert _max_free(fs) == 900
 
 
+def test_mounts_ignore_nonfinite_free_space():
+    for free in (float("inf"), float("-inf"), float("nan")):
+        status = {"filesystem": [{"mount_point": "/", "free": free}]}
+        assert _mounts(status) == []
+        assert _max_free(status) is None
+
+
 def test_maintenance_on():
     assert _maintenance_on({"enabled": True}) is True
     assert _maintenance_on({"enabled": False}) is False
