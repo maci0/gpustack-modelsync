@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import ipaddress
 import logging
+import math
 import os
 from collections.abc import AsyncIterator
 from typing import Any
@@ -376,10 +377,12 @@ class GPUStackClient:
 # number is expected, number where a path is expected) must degrade, not crash
 # the whole worker fetch. bool excluded (it is an int subclass).
 def _int(x) -> int:
-    return int(x) if isinstance(x, (int, float)) and not isinstance(x, bool) else 0
+    return _int_or_none(x) or 0
 
 
 def _int_or_none(x) -> int | None:
+    if isinstance(x, float) and not math.isfinite(x):
+        return None
     return int(x) if isinstance(x, (int, float)) and not isinstance(x, bool) else None
 
 
